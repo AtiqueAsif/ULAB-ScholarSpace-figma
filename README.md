@@ -4,6 +4,9 @@ ULAB ScholarSpace is a modern AI-powered academic platform designed to help stud
 
 This project includes a complete UI/UX system with a marketing landing page and a full academic dashboard. The design was created using Figma and Google Stitch, focusing on clean layout, usability, and real-world use cases.
 
+## Design Preview
+
+https://www.figma.com/design/0dRCnJ28GfVn9blTk9GEBt/Figma_basic?node-id=448-3&m=dev&t=YzFnTJPlYXJXtAAB-1
 ---
 
 ## Project Overview
